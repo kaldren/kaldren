@@ -11,6 +11,10 @@ I love using a team of extremely capable AI agents to build amazing solutions.
 - Technical writing
 - Experiments and continuous learning
 
+## 🧰 Tools
+
+- **[AI Solution Architect Explorer](https://kaldren.github.io/ai-solution-architect-explorer/)** ([repo](https://github.com/kaldren/ai-solution-architect-explorer)): a catalog of enterprise-ready AI technologies you can browse, compare side by side and see on a cloud map, refreshed every month by an AI research workflow.
+
 ## 📫 Connect with me
 
 - 🌐 Website: https://kaloyandrenski.com
