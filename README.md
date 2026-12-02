@@ -17,7 +17,7 @@ I love using a team of extremely capable AI agents to build amazing solutions.
 
 ## 🧪 Hands-on labs
 
-Small, runnable labs I build to learn a technology by using it.
+Small, runnable labs I build.
 
 - **[Keycloak Lab](https://github.com/kaldren/keycloak-demo)**: an interactive guide running next to a real Keycloak in Docker Compose. It walks through OIDC login with PKCE, tokens, roles, single sign-on, revocation, MFA and identity brokering, and ends with when (and when not) to use Keycloak.
 
